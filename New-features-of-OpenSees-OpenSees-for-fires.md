@@ -1,0 +1,1 @@
+ 1. Just notice that New release has enabled commands to print matrix A&B by typing "PrintA" "PrintB".
